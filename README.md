@@ -1,166 +1,278 @@
-<h1 align="center">
-✨ Hi there, I'm <span style="color:#ff69b4;">Asmita Tagad</span> 👋
-</h1>
 
-<h3 align="center">
-Software Engineer | Full Stack Engineer | Next.js • MERN • AEM • AWS
-</h3>
+<!-- HERO SECTION -->
 
-<p align="center">
-  <img alt="coding" width="420"
-  src="https://cdn.dribbble.com/users/1162077/screenshots/15783018/media/df401e6e0972f6a9a207b52cc9519281.gif">
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=asmitatagad&label=Profile%20Views&color=ff69b4&style=for-the-badge"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:8e44ad,100:ff69b4&height=220&section=header&text=Asmita%20Tagad&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20Product%20Security&descAlignY=58&descSize=18" width="100%" />
 
----
+<a href="https://github.com/AsmitaTagad">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&lines=Building+Scalable+Web+Applications;Exploring+Product+Security+%26+DevSecOps;React+%7C+Node.js+%7C+TypeScript;Learning+%2C+Building+%2C+Securing" alt="Typing SVG" />
+</a>
 
-# 👩‍💻 Engineer Profile
+<br/>
 
-I’m a **Software Engineer at Damco working on Bajaj Finserv’s enterprise fintech platform**, building high-performance frontend architecture and scalable production systems serving lakhs of monthly loan applications.
+<a href="https://github.com/AsmitaTagad">
+  <img src="https://komarev.com/ghpvc/?username=asmitatagad&label=PROFILE+VIEWS&color=ff69b4&style=flat-square" />
+</a>
+<img src="https://img.shields.io/badge/Experience-3.7%2B%20Years-8e44ad?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-Product%20Security-ff69b4?style=flat-square"/>
 
-Previously, I architected and launched **two end-to-end production platforms as a sole developer**, handling backend APIs, admin dashboards, and mobile integrations supporting 500+ daily active users with 99.9% uptime.
-
-Core strengths:
-
-• Performance optimization (Core Web Vitals)
-• Enterprise frontend architecture (Next.js + AEM)
-• REST API system design (Node.js)
-• MongoDB schema modeling
-• Authentication & workflow automation
-• Cloud integrations (AWS + Firebase)
+</div>
 
 ---
 
-# 💼 Professional Experience
+## ✨ About Me
 
-## Software Engineer — Damco Solutions
+Hi! I'm **Asmita**, a Full Stack Software Engineer passionate about building scalable applications and exploring secure software engineering.
 
-Client: Bajaj Finserv
+With **3.7 years of experience**, I've worked on enterprise fintech, AI-powered SaaS and B2B applications across web and mobile platforms.
 
-Key engineering impact:
+Currently, I'm expanding my expertise in **Product Security, Application Security and DevSecOps**, combining my development background with secure coding and vulnerability remediation.
 
-• Improved Core Web Vitals by **30%** across multilingual fintech pages serving lakhs of monthly users
-• Built reusable **AEM component architecture** reducing feature delivery time by **40%**
-• Eliminated **100% critical GHAS & SonarQube vulnerabilities** before production release
-• Delivered production fintech modules using **TypeScript + Next.js + AEM**
-• Collaborated across product, QA, and design teams in Agile sprint environments
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### 💻 Engineering
 
-## Full Stack Developer — FreedyGo (Setup My Hotel Pvt. Ltd.)
+- Full Stack Development
+- Frontend Architecture
+- REST API Development
+- Database Design & Optimization
+- AI-powered Applications
+- Cloud Integrations
 
-Worked as **sole developer** designing and launching two live platforms from scratch.
+</td>
+<td width="50%" valign="top">
 
-Engineering impact:
+### 🔐 Security Interests
 
-• Built **FreedyGo (B2B)** hospitality supply chain system
-• Built **MeatA2Z (B2C)** delivery platform
-• Designed full backend architecture and shipped **20+ REST APIs**
-• Supported **500+ daily active users** with **99.9% uptime**
-• Reduced operational processing time by **35%** via automation dashboards
-• Designed scalable MongoDB schema for multi-tenant inventory systems
-• Integrated Firebase Auth + AWS S3 for secure login and media delivery
+- Secure Software Development
+- OWASP Top 10
+- Application Security
+- Security Code Remediation
+- Dependency Vulnerabilities
+- CI/CD Security
 
----
-
-# 🚀 Production Platforms
-
-## Bajaj Finserv — Wheels Loan Platform
-
-Enterprise fintech frontend platform processing lakhs of loan applications monthly.
-
-Tech:
-
-TypeScript • Next.js • AEM • SolidJS
-
-Impact:
-
-• 30% Core Web Vitals improvement
-• Component-driven CMS architecture
-• Performance-first UI engineering
-
----
-##Skilotech — Training & Certification Analytics Platform
-
-Enterprise-grade certification lifecycle and training analytics system.
-
-Impact:
-
-• Designed certification workflow engine for structured training pipelines  
-• Built analytics dashboards for performance tracking & reporting insights  
-• Implemented Resume and Cover letter creation.  
-• Optimized reporting architecture for operational visibility
+</td>
+</tr>
+</table>
 
 ---
 
-## FreedyGo — B2B Hospitality Supply Chain Platform
+## 🛠️ Technology Universe
 
-End-to-end logistics workflow system.
+<div align="center">
 
-Impact:
+### Languages & Frontend
 
-• Vendor & delivery workflow automation
-• Real-time operational dashboards
-• Order lifecycle API architecture
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,tailwind&theme=dark" />
 
----
+### Backend & Database
 
-## MeatA2Z — B2C Delivery Platform
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase&theme=dark" />
 
-Consumer delivery platform supporting real-time order tracking.
+### Cloud & Development Tools
 
-Impact:
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,vscode,postman&theme=dark" />
 
-• Authentication pipeline
-• Inventory-aware order lifecycle
-• Scalable MongoDB architecture
+### Application Security & DevSecOps
 
----
+<img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub%20Advanced%20Security-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS%20IAM-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
 
-# ⚙️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,firebase,aws,git,github,vscode&theme=light"/>
-</p>
-
-Specializations:
-
-Frontend Performance Engineering
-REST API Architecture
-MongoDB Schema Design
-Enterprise CMS Integration (AEM)
-Cloud Media & Auth Systems
+</div>
 
 ---
 
-# 📊 GitHub Analytics
+## 💼 Professional Journey
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=asmitatagad&show_icons=true&theme=rose_pine&hide_border=true"/>
-</p>
+<details open>
+<summary><b>🚀 Software Engineer I | Damco Solutions</b> — Client: Bajaj Finserv</summary>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asmitatagad&layout=compact&theme=rose_pine&hide_border=true"/>
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=asmitatagad&theme=rose_pine"/>
-</p>
+**November 2025 – March 2026**
+
+Working on enterprise fintech applications using React.js, TypeScript, SolidJS and Adobe Experience Manager.
+
+**Key Contributions**
+
+- Improved Core Web Vitals by **30%** through frontend performance optimization.
+- Developed reusable multilingual AEM components.
+- Analyzed and resolved SonarQube findings, including code smells, bugs and duplicated code.
+- Investigated and remediated GitHub Advanced Security code scanning alerts.
+- Identified vulnerable third-party dependencies, upgraded affected packages and validated compatibility.
+
+**Technology:** React.js · TypeScript · SolidJS · AEM · SonarQube · GHAS
+
+</details>
+
+<details>
+<summary><b>⚡ Full Stack Developer | FreedyGo – Setup My Hotel Pvt. Ltd.</b></summary>
+
+<br/>
+
+**August 2022 – November 2025**
+
+Developed AI-powered SaaS, B2B and e-commerce applications across web and mobile platforms.
+
+**Key Contributions**
+
+- Developed applications using React.js, Next.js, React Native, Node.js and MongoDB.
+- Designed REST APIs supporting authentication, RBAC and business workflows.
+- Built role-specific Admin, Vendor and Delivery dashboards.
+- Worked with GitHub Actions and CI/CD workflows.
+- Worked with AWS IAM and OWASP Top 10 security considerations during development.
+- Integrated AWS, Firebase and OpenAI services.
+- Optimized MongoDB schemas, indexes and backend API performance.
+
+**Technology:** React · Next.js · React Native · Node.js · Express.js · MongoDB · AWS · Firebase
+
+</details>
 
 ---
 
-# 📈 Currently Advancing Expertise In
+## 🚀 Featured Projects
 
-• System Design for scalable platforms
-• Distributed architecture fundamentals
-• CI/CD with GitHub Actions
-• AWS infrastructure (S3 • EC2 • Amplify)
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 Skilotech
+**AI Recruitment SaaS**
+
+AI-powered recruitment platform supporting resume analysis, job matching and document generation.
+
+**Tech Stack**
+
+`React` `Next.js` `Node.js` `MongoDB` `OpenAI` `RAG` `AWS`
+
+- AI resume analysis
+- Semantic candidate matching
+- RAG-based workflows
+- Resume and cover letter generation
+
+</td>
+<td width="50%" valign="top">
+
+### 🏨 FreedyGo
+**B2B Hospitality SaaS**
+
+Role-based hospitality platform supporting business operations and supply chain workflows.
+
+**Tech Stack**
+
+`React` `React Native` `Node.js` `MongoDB` `AWS` `Firebase`
+
+- Admin and vendor dashboards
+- Delivery workflows
+- Authentication and RBAC
+- Inventory and notifications
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏦 Bajaj Finserv
+**Wheels Loan Platform**
+
+Enterprise fintech frontend application.
+
+**Tech Stack**
+
+`React` `TypeScript` `SolidJS` `AEM`
+
+- Reusable UI architecture
+- Multilingual content
+- Performance optimization
+- Code quality and security remediation
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 MeatA2Z
+**E-Commerce Platform**
+
+Backend development for an e-commerce and delivery platform.
+
+**Tech Stack**
+
+`Node.js` `MongoDB`
+
+- Backend application development
+- Product and business workflows
+- Database functionality
+
+</td>
+</tr>
+</table>
 
 ---
 
-# ✨ Engineering Principle
+## 🔐 My Security Learning Journey
 
-> I build performance-optimized systems that scale reliably in production environments.
+I'm actively developing deeper skills in Product Security and DevSecOps.
+
+<div align="center">
+
+| Domain | Areas of Exploration |
+|:---|:---|
+| Application Security | OWASP Top 10, API Security |
+| Security Testing | SAST, SCA, DAST |
+| DevSecOps | GitHub Actions, CI/CD Security |
+| Cloud Security | AWS IAM, Least Privilege |
+| Vulnerability Management | CVE, CVSS, Remediation |
+| Container Security | Docker, Trivy |
+| AI Security | Prompt Injection, RAG Security |
+| Secure Engineering | SSDLC, Threat Modeling |
+
+</div>
+
+**Current focus:** Building a secure AI-powered application that brings together full-stack development, application security, automated security testing and AI security.
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=asmitatagad&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asmitatagad&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=asmitatagad&theme=tokyonight" width="95%" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/asmita-tagad-174a4918b/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/AsmitaTagad">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="mailto:asmitatagad18@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**💬 Always happy to connect, collaborate and learn together!**
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff69b4,50:8e44ad,100:1a1b27&height=110&section=footer" width="100%" />
